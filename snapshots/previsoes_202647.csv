@@ -1,0 +1,241 @@
+nivel_geo,geo_id,uf,nome,lat,lon,data_origem,h,data_prev,prev,inf,sup,nivel_alerta
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-22,1,2026-11-29,84,58,122,Laranja
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-22,2,2026-12-06,77,54,112,Laranja
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-22,3,2026-12-13,70,46,107,Laranja
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-22,4,2026-12-20,68,40,114,Laranja
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-22,1,2026-11-29,43,29,63,Amarelo
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-22,2,2026-12-06,43,30,62,Amarelo
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-22,3,2026-12-13,38,26,55,Amarelo
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-22,4,2026-12-20,39,26,58,Amarelo
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-22,1,2026-11-29,23,15,34,Amarelo
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-22,2,2026-12-06,22,13,38,Amarelo
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-22,3,2026-12-13,22,12,41,Amarelo
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-22,4,2026-12-20,23,12,43,Amarelo
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-22,1,2026-11-29,24,17,35,Verde
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-22,2,2026-12-06,24,16,36,Verde
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-22,3,2026-12-13,25,16,38,Verde
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-22,4,2026-12-20,25,16,39,Verde
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-22,1,2026-11-29,46,34,62,Verde
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-22,2,2026-12-06,46,28,75,Verde
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-22,3,2026-12-13,45,23,89,Verde
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-22,4,2026-12-20,45,19,108,Verde
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-22,1,2026-11-29,22,14,32,Verde
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-22,2,2026-12-06,22,11,43,Verde
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-22,3,2026-12-13,22,10,47,Verde
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-22,4,2026-12-20,21,7,57,Verde
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-22,1,2026-11-29,261,203,335,Amarelo
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-22,2,2026-12-06,251,191,329,Amarelo
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-22,3,2026-12-13,247,186,327,Amarelo
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-22,4,2026-12-20,255,186,351,Amarelo
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-22,1,2026-11-29,57,44,75,Laranja
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-22,2,2026-12-06,60,45,78,Laranja
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-22,3,2026-12-13,59,45,79,Laranja
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-22,4,2026-12-20,55,41,73,Laranja
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-22,1,2026-11-29,659,531,819,Vermelho
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-22,2,2026-12-06,659,504,861,Vermelho
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-22,3,2026-12-13,641,468,878,Vermelho
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-22,4,2026-12-20,634,412,978,Vermelho
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-22,1,2026-11-29,14,8,22,Verde
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-22,2,2026-12-06,13,8,22,Verde
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-22,3,2026-12-13,13,6,28,Verde
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-22,4,2026-12-20,14,6,31,Verde
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-22,1,2026-11-29,2,1,6,Verde
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-22,2,2026-12-06,2,0,8,Verde
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-22,3,2026-12-13,3,0,10,Verde
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-22,4,2026-12-20,3,0,11,Verde
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-22,1,2026-11-29,24,15,38,Amarelo
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-22,2,2026-12-06,24,13,44,Amarelo
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-22,3,2026-12-13,27,12,58,Amarelo
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-22,4,2026-12-20,29,12,70,Amarelo
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-22,1,2026-11-29,251,203,309,Laranja
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-22,2,2026-12-06,253,181,353,Laranja
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-22,3,2026-12-13,252,170,373,Laranja
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-22,4,2026-12-20,248,160,385,Laranja
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-22,1,2026-11-29,24,17,35,Verde
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-22,2,2026-12-06,24,16,37,Verde
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-22,3,2026-12-13,24,15,37,Verde
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-22,4,2026-12-20,24,14,41,Verde
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-22,1,2026-11-29,56,43,72,Amarelo
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-22,2,2026-12-06,54,40,74,Amarelo
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-22,3,2026-12-13,52,34,81,Amarelo
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-22,4,2026-12-20,51,31,85,Amarelo
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-22,1,2026-11-29,6,3,11,Verde
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-22,2,2026-12-06,6,3,11,Verde
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-22,3,2026-12-13,6,3,12,Verde
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-22,4,2026-12-20,6,2,14,Verde
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-22,1,2026-11-29,72,55,94,Amarelo
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-22,2,2026-12-06,71,46,109,Amarelo
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-22,3,2026-12-13,70,43,113,Amarelo
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-22,4,2026-12-20,67,40,110,Amarelo
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-22,1,2026-11-29,12,8,16,Verde
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-22,2,2026-12-06,11,7,18,Verde
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-22,3,2026-12-13,10,5,19,Verde
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-22,4,2026-12-20,10,3,24,Verde
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,1,2026-11-29,174,125,242,Amarelo
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,2,2026-12-06,163,103,255,Verde
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,3,2026-12-13,154,94,252,Verde
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,4,2026-12-20,148,83,263,Verde
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-22,1,2026-11-29,40,27,58,Amarelo
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-22,2,2026-12-06,36,24,55,Amarelo
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-22,3,2026-12-13,36,23,56,Amarelo
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-22,4,2026-12-20,37,22,60,Amarelo
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-22,1,2026-11-29,2,1,4,Verde
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-22,2,2026-12-06,2,0,6,Verde
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-22,3,2026-12-13,1,0,13,Verde
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-22,4,2026-12-20,1,0,17,Verde
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-22,1,2026-11-29,13,6,30,Amarelo
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-22,2,2026-12-06,13,5,33,Amarelo
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-22,3,2026-12-13,13,4,33,Amarelo
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-22,4,2026-12-20,12,4,34,Amarelo
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-22,1,2026-11-29,14,9,22,Amarelo
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-22,2,2026-12-06,13,8,22,Amarelo
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-22,3,2026-12-13,13,7,23,Amarelo
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-22,4,2026-12-20,13,7,25,Amarelo
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-22,1,2026-11-29,39,26,58,Amarelo
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-22,2,2026-12-06,38,25,57,Amarelo
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-22,3,2026-12-13,36,21,59,Amarelo
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-22,4,2026-12-20,37,23,60,Amarelo
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-22,1,2026-11-29,396,326,482,Amarelo
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-22,2,2026-12-06,373,290,481,Amarelo
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-22,3,2026-12-13,324,220,476,Amarelo
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-22,4,2026-12-20,290,175,481,Verde
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-22,1,2026-11-29,30,22,40,Amarelo
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-22,2,2026-12-06,29,19,45,Amarelo
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-22,3,2026-12-13,28,17,47,Amarelo
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-22,4,2026-12-20,27,16,46,Amarelo
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-22,1,2026-11-29,40,30,53,Laranja
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-22,2,2026-12-06,37,24,56,Laranja
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-22,3,2026-12-13,35,18,69,Laranja
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-22,4,2026-12-20,33,14,74,Amarelo
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-22,1,2026-11-29,90,72,113,Amarelo
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-22,2,2026-12-06,83,60,117,Amarelo
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-22,3,2026-12-13,76,52,111,Amarelo
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-22,4,2026-12-20,68,46,103,Amarelo
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-22,1,2026-11-29,25,16,41,Verde
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-22,2,2026-12-06,25,15,40,Verde
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-22,3,2026-12-13,25,14,43,Verde
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-22,4,2026-12-20,25,13,46,Verde
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-22,1,2026-11-29,80,63,101,Laranja
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-22,2,2026-12-06,80,58,110,Laranja
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-22,3,2026-12-13,81,55,119,Laranja
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-22,4,2026-12-20,80,46,140,Laranja
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-22,1,2026-11-29,33,25,44,Laranja
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-22,2,2026-12-06,32,21,49,Laranja
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-22,3,2026-12-13,31,19,50,Laranja
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-22,4,2026-12-20,31,18,52,Laranja
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-22,1,2026-11-29,32,20,53,Amarelo
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-22,2,2026-12-06,32,19,54,Amarelo
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-22,3,2026-12-13,30,18,51,Amarelo
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-22,4,2026-12-20,30,17,53,Amarelo
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-22,1,2026-11-29,31,22,42,Amarelo
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-22,2,2026-12-06,28,19,41,Amarelo
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-22,3,2026-12-13,26,17,41,Amarelo
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-22,4,2026-12-20,25,15,41,Amarelo
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-22,1,2026-11-29,84,58,122,Laranja
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-22,2,2026-12-06,77,54,112,Laranja
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-22,3,2026-12-13,70,46,107,Laranja
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-22,4,2026-12-20,68,40,114,Laranja
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-22,1,2026-11-29,43,29,63,Amarelo
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-22,2,2026-12-06,43,30,62,Amarelo
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-22,3,2026-12-13,38,26,55,Amarelo
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-22,4,2026-12-20,39,26,58,Amarelo
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-22,1,2026-11-29,23,15,34,Amarelo
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-22,2,2026-12-06,22,13,38,Amarelo
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-22,3,2026-12-13,22,12,41,Amarelo
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-22,4,2026-12-20,23,12,43,Amarelo
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-22,1,2026-11-29,24,17,35,Verde
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-22,2,2026-12-06,24,16,36,Verde
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-22,3,2026-12-13,25,16,38,Verde
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-22,4,2026-12-20,25,16,39,Verde
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-22,1,2026-11-29,78,54,115,Verde
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-22,2,2026-12-06,78,47,129,Verde
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-22,3,2026-12-13,75,41,140,Verde
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-22,4,2026-12-20,75,36,161,Verde
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-22,1,2026-11-29,22,14,32,Verde
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-22,2,2026-12-06,22,11,43,Verde
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-22,3,2026-12-13,22,10,47,Verde
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-22,4,2026-12-20,21,7,57,Verde
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-22,1,2026-11-29,261,203,335,Amarelo
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-22,2,2026-12-06,251,191,329,Amarelo
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-22,3,2026-12-13,247,186,327,Amarelo
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-22,4,2026-12-20,255,186,351,Amarelo
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-22,1,2026-11-29,57,44,75,Laranja
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-22,2,2026-12-06,60,45,78,Laranja
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-22,3,2026-12-13,59,45,79,Laranja
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-22,4,2026-12-20,55,41,73,Laranja
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-22,1,2026-11-29,659,531,819,Vermelho
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-22,2,2026-12-06,659,504,861,Vermelho
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-22,3,2026-12-13,641,468,878,Vermelho
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-22,4,2026-12-20,634,412,978,Vermelho
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-22,1,2026-11-29,14,8,22,Verde
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-22,2,2026-12-06,13,8,22,Verde
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-22,3,2026-12-13,13,6,28,Verde
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-22,4,2026-12-20,14,6,31,Verde
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-22,1,2026-11-29,2,1,6,Verde
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-22,2,2026-12-06,2,0,8,Verde
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-22,3,2026-12-13,3,0,10,Verde
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-22,4,2026-12-20,3,0,11,Verde
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-22,1,2026-11-29,24,15,38,Amarelo
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-22,2,2026-12-06,24,13,44,Amarelo
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-22,3,2026-12-13,27,12,58,Amarelo
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-22,4,2026-12-20,29,12,70,Amarelo
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-22,1,2026-11-29,282,225,351,Amarelo
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-22,2,2026-12-06,281,200,394,Amarelo
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-22,3,2026-12-13,278,187,414,Amarelo
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-22,4,2026-12-20,273,175,426,Amarelo
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-22,1,2026-11-29,24,17,35,Verde
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-22,2,2026-12-06,24,16,37,Verde
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-22,3,2026-12-13,24,15,37,Verde
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-22,4,2026-12-20,24,14,41,Verde
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-22,1,2026-11-29,56,43,72,Amarelo
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-22,2,2026-12-06,54,40,74,Amarelo
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-22,3,2026-12-13,52,34,81,Amarelo
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-22,4,2026-12-20,51,31,85,Amarelo
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-22,1,2026-11-29,119,91,156,Amarelo
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-22,2,2026-12-06,118,82,170,Amarelo
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-22,3,2026-12-13,118,77,181,Amarelo
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-22,4,2026-12-20,117,66,206,Amarelo
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-22,1,2026-11-29,72,55,94,Amarelo
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-22,2,2026-12-06,71,46,109,Amarelo
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-22,3,2026-12-13,70,43,113,Amarelo
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-22,4,2026-12-20,67,40,110,Amarelo
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-22,1,2026-11-29,12,8,16,Verde
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-22,2,2026-12-06,11,7,18,Verde
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-22,3,2026-12-13,10,5,19,Verde
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-22,4,2026-12-20,10,3,24,Verde
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,1,2026-11-29,174,125,242,Amarelo
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,2,2026-12-06,163,103,255,Verde
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,3,2026-12-13,154,94,252,Verde
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,4,2026-12-20,148,83,263,Verde
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-22,1,2026-11-29,40,27,58,Amarelo
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-22,2,2026-12-06,36,24,55,Amarelo
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-22,3,2026-12-13,36,23,56,Amarelo
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-22,4,2026-12-20,37,22,60,Amarelo
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-22,1,2026-11-29,2,1,4,Verde
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-22,2,2026-12-06,2,0,6,Verde
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-22,3,2026-12-13,1,0,13,Verde
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-22,4,2026-12-20,1,0,17,Verde
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-22,1,2026-11-29,13,6,30,Amarelo
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-22,2,2026-12-06,13,5,33,Amarelo
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-22,3,2026-12-13,13,4,33,Amarelo
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-22,4,2026-12-20,12,4,34,Amarelo
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-22,1,2026-11-29,14,9,22,Amarelo
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-22,2,2026-12-06,13,8,22,Amarelo
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-22,3,2026-12-13,13,7,23,Amarelo
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-22,4,2026-12-20,13,7,25,Amarelo
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-22,1,2026-11-29,39,26,58,Amarelo
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-22,2,2026-12-06,38,25,57,Amarelo
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-22,3,2026-12-13,36,21,59,Amarelo
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-22,4,2026-12-20,37,23,60,Amarelo
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-22,1,2026-11-29,511,414,636,Amarelo
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-22,2,2026-12-06,481,365,638,Amarelo
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-22,3,2026-12-13,425,286,630,Amarelo
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-22,4,2026-12-20,383,234,630,Amarelo
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-22,1,2026-11-29,30,22,40,Amarelo
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-22,2,2026-12-06,29,19,45,Amarelo
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-22,3,2026-12-13,28,17,47,Amarelo
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-22,4,2026-12-20,27,16,46,Amarelo
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-22,1,2026-11-29,40,30,53,Laranja
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-22,2,2026-12-06,37,24,56,Laranja
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-22,3,2026-12-13,35,18,69,Laranja
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-22,4,2026-12-20,33,14,74,Amarelo
