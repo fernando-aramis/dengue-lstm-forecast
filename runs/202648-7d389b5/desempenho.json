@@ -1,0 +1,49 @@
+{
+  "gerado_em": "2026-12-11T02:34:40+00:00",
+  "criterio": {
+    "atraso_semanas": 4,
+    "n_min": 100
+  },
+  "por_h": {
+    "1": {
+      "n": 33,
+      "acertos": 22,
+      "cobertura": 0.6666666666666666,
+      "wilson_inf": 0.4960789442780561,
+      "wilson_sup": 0.8024977232077931,
+      "largura_media": 86.39393939393939,
+      "mae_lstm": 57.15151515151515,
+      "mae_ingenuo": 49.666666666666664,
+      "skill": -0.1507016473459426,
+      "mae_log_lstm": 0.30842405595908096,
+      "mae_log_ingenuo": 0.24592580559018473,
+      "skill_log": -0.254134576153608,
+      "mae_mediano_cidade_lstm": 19.0,
+      "mae_mediano_cidade_ingenuo": 15.0,
+      "skill_mediano_cidade": -0.2666666666666666,
+      "n_cidades": 33
+    },
+    "2": {
+      "n": 0
+    },
+    "3": {
+      "n": 0
+    },
+    "4": {
+      "n": 0
+    }
+  },
+  "snapshots_usados": [
+    "previsoes_202643.csv",
+    "previsoes_202644.csv",
+    "previsoes_202645.csv",
+    "previsoes_202646.csv",
+    "previsoes_202647.csv",
+    "previsoes_202648.csv"
+  ],
+  "periodo": {
+    "inicio": "2026-11-01",
+    "fim": "2026-11-01"
+  },
+  "ultima_semana_observada": "2026-11-29"
+}
