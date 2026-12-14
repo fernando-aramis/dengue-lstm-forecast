@@ -4,7 +4,7 @@
 # python:3.11-slim (Debian 13/trixie) — digest resolvido em 2026-11-09.
 # Para re-pinar no futuro: docker pull python:3.11-slim && \
 #   docker inspect --format '{{index .RepoDigests 0}}' python:3.11-slim
-FROM python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # Security updates do Debian no build (fecha CVEs HIGH/CRITICAL corrigíveis da base).
 RUN apt-get update && apt-get -y upgrade \
