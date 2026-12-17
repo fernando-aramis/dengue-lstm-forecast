@@ -1,0 +1,65 @@
+{
+  "gerado_em": "2026-12-17T15:59:54+00:00",
+  "criterio": {
+    "atraso_semanas": 4,
+    "n_min": 100
+  },
+  "por_h": {
+    "1": {
+      "n": 66,
+      "acertos": 47,
+      "cobertura": 0.7121212121212122,
+      "wilson_inf": 0.5936275059135345,
+      "wilson_sup": 0.8072805002019328,
+      "largura_media": 89.12121212121212,
+      "mae_lstm": 51.07575757575758,
+      "mae_ingenuo": 37.696969696969695,
+      "skill": -0.354903536977492,
+      "mae_log_lstm": 0.26598920770287027,
+      "mae_log_ingenuo": 0.1896137332635175,
+      "skill_log": -0.4027950566914329,
+      "mae_mediano_cidade_lstm": 13.5,
+      "mae_mediano_cidade_ingenuo": 10.0,
+      "skill_mediano_cidade": -0.3500000000000001,
+      "n_cidades": 33
+    },
+    "2": {
+      "n": 33,
+      "acertos": 22,
+      "cobertura": 0.6666666666666666,
+      "wilson_inf": 0.4960789442780561,
+      "wilson_sup": 0.8024977232077931,
+      "largura_media": 112.93939393939394,
+      "mae_lstm": 56.06060606060606,
+      "mae_ingenuo": 48.84848484848485,
+      "skill": -0.14764267990074442,
+      "mae_log_lstm": 0.3027565004273453,
+      "mae_log_ingenuo": 0.26363611895844646,
+      "skill_log": -0.1483877915645726,
+      "mae_mediano_cidade_lstm": 14.0,
+      "mae_mediano_cidade_ingenuo": 12.0,
+      "skill_mediano_cidade": -0.16666666666666674,
+      "n_cidades": 33
+    },
+    "3": {
+      "n": 0
+    },
+    "4": {
+      "n": 0
+    }
+  },
+  "snapshots_usados": [
+    "previsoes_202643.csv",
+    "previsoes_202644.csv",
+    "previsoes_202645.csv",
+    "previsoes_202646.csv",
+    "previsoes_202647.csv",
+    "previsoes_202648.csv",
+    "previsoes_202649.csv"
+  ],
+  "periodo": {
+    "inicio": "2026-11-01",
+    "fim": "2026-11-08"
+  },
+  "ultima_semana_observada": "2026-12-06"
+}
