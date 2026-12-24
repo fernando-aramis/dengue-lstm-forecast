@@ -1,0 +1,81 @@
+{
+  "gerado_em": "2026-12-24T16:22:44+00:00",
+  "criterio": {
+    "atraso_semanas": 4,
+    "n_min": 100
+  },
+  "por_h": {
+    "1": {
+      "n": 99,
+      "acertos": 74,
+      "cobertura": 0.7474747474747475,
+      "wilson_inf": 0.6537553108987586,
+      "wilson_sup": 0.822706230603024,
+      "largura_media": 94.32323232323232,
+      "mae_lstm": 49.898989898989896,
+      "mae_ingenuo": 37.303030303030305,
+      "skill": -0.33766585431898166,
+      "mae_log_lstm": 0.24557865447862343,
+      "mae_log_ingenuo": 0.17619759358772716,
+      "skill_log": -0.3937684929638501,
+      "mae_mediano_cidade_lstm": 15.0,
+      "mae_mediano_cidade_ingenuo": 11.666666666666666,
+      "skill_mediano_cidade": -0.2857142857142858,
+      "n_cidades": 33
+    },
+    "2": {
+      "n": 66,
+      "acertos": 49,
+      "cobertura": 0.7424242424242424,
+      "wilson_inf": 0.6256690145359197,
+      "wilson_sup": 0.8325115638817572,
+      "largura_media": 117.25757575757575,
+      "mae_lstm": 59.60606060606061,
+      "mae_ingenuo": 43.34848484848485,
+      "skill": -0.37504369101712687,
+      "mae_log_lstm": 0.2766080340200424,
+      "mae_log_ingenuo": 0.22683200382568453,
+      "skill_log": -0.21944006733992305,
+      "mae_mediano_cidade_lstm": 14.5,
+      "mae_mediano_cidade_ingenuo": 12.5,
+      "skill_mediano_cidade": -0.15999999999999992,
+      "n_cidades": 33
+    },
+    "3": {
+      "n": 33,
+      "acertos": 23,
+      "cobertura": 0.696969696969697,
+      "wilson_inf": 0.5266186485419944,
+      "wilson_sup": 0.8262446857594641,
+      "largura_media": 136.27272727272728,
+      "mae_lstm": 79.18181818181819,
+      "mae_ingenuo": 75.60606060606061,
+      "skill": -0.047294589178356716,
+      "mae_log_lstm": 0.3232978569952384,
+      "mae_log_ingenuo": 0.30599521909967786,
+      "skill_log": -0.05654545174421233,
+      "mae_mediano_cidade_lstm": 18.0,
+      "mae_mediano_cidade_ingenuo": 18.0,
+      "skill_mediano_cidade": 0.0,
+      "n_cidades": 33
+    },
+    "4": {
+      "n": 0
+    }
+  },
+  "snapshots_usados": [
+    "previsoes_202643.csv",
+    "previsoes_202644.csv",
+    "previsoes_202645.csv",
+    "previsoes_202646.csv",
+    "previsoes_202647.csv",
+    "previsoes_202648.csv",
+    "previsoes_202649.csv",
+    "previsoes_202650.csv"
+  ],
+  "periodo": {
+    "inicio": "2026-11-01",
+    "fim": "2026-11-15"
+  },
+  "ultima_semana_observada": "2026-12-13"
+}

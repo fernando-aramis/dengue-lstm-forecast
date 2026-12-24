@@ -1,13 +1,13 @@
 {
-  "run": "202649-7d389b5",
-  "se_origem": "2026-12-06",
+  "run": "202650-7d389b5",
+  "se_origem": "2026-12-13",
   "sha256": {
-    "previsoes.csv": "8b0df6bb0948089f798836387ee1180ef953d5266d4fd808c6d3d7ea7a63bc51",
-    "historico.csv": "dd59b7765ddea1f98fc02b24ce63aa58a0502e83c4e979743b0566b822ffadda",
-    "_meta.json": "6360fd49590238f61fb6cf803959eb071adf85a29e72419ff8e8538171f95aa8",
-    "eda.json": "f809023a63cd8ea54b293e100a2f594daa749ba617ad175055dc201d7963794e",
-    "limite_treino.csv": "ff64d919567da25c09313b83d7e5ef40d05ab22da2b1f607987173e1c5bb1658",
-    "desempenho.json": "d47c6300449fc9e683e4104b4e7cf07be172728799ad86cc2dd1631ad2572024",
-    "previsoes_anterior.csv": "702382fe87533ad7ba54d770977b2a36df19e99ab23479bfe520eeba72061bae"
+    "previsoes.csv": "ca58c1f0408a37b2acc40b4c7e6e9c3ecc01019f7a4a6a22d6027a87e3542535",
+    "historico.csv": "83d695a5ff64b2fc79d686c7d192b73830692877f34121df9cdc25779524d786",
+    "_meta.json": "eed720a65c7344eab8b4ed3429000fd79856c89de9fc713704fcce9947c811f7",
+    "eda.json": "01fe84bd35b6dcdfab92866d5ad9b6ce55bd0e983276135477fda945eb50e511",
+    "limite_treino.csv": "888bad047956d93704427d540c13e87127a012965fa104807a222a09ed27c0fb",
+    "desempenho.json": "294f9d4fc1149fd876229834b84992c9ed5c036dab1905b95373d83dadc383cd",
+    "previsoes_anterior.csv": "8b0df6bb0948089f798836387ee1180ef953d5266d4fd808c6d3d7ea7a63bc51"
   }
 }
