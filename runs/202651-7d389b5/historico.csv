@@ -1,0 +1,1201 @@
+nivel_geo,geo_id,uf,nome,lat,lon,data,casos
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-08-09,118
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-08-16,128
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-08-23,137
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-08-30,127
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-09-06,99
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-09-13,85
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-09-20,91
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-09-27,127
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-10-04,122
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-10-11,102
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-10-18,98
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-10-25,108
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-01,130
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-08,116
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-15,154
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-22,147
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-11-29,184
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-12-06,206
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-12-13,185
+municipio,1200401,AC,Rio Branco,-9.97,-67.81,2026-12-20,160
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-08-09,99
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-08-16,88
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-08-23,95
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-08-30,105
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-09-06,80
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-09-13,93
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-09-20,79
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-09-27,79
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-10-04,68
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-10-11,70
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-10-18,65
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-10-25,52
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-01,77
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-08,68
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-15,46
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-22,38
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-11-29,44
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-12-06,48
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-12-13,47
+municipio,2704302,AL,Maceió,-9.67,-35.74,2026-12-20,45
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-08-09,42
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-08-16,77
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-08-23,70
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-08-30,43
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-09-06,54
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-09-13,56
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-09-20,56
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-09-27,36
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-10-04,22
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-10-11,22
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-10-18,28
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-10-25,14
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-01,26
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-08,26
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-15,20
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-22,17
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-11-29,20
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-12-06,20
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-12-13,16
+municipio,1600303,AP,Macapá,0.03,-51.07,2026-12-20,16
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-08-09,97
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-08-16,126
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-08-23,97
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-08-30,87
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-09-06,78
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-09-13,84
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-09-20,81
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-09-27,64
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-10-04,67
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-10-11,69
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-10-18,73
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-10-25,52
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-01,70
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-08,66
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-15,81
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-22,63
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-11-29,57
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-12-06,69
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-12-13,89
+municipio,1302603,AM,Manaus,-3.12,-60.02,2026-12-20,58
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-08-09,391
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-08-16,327
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-08-23,278
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-08-30,248
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-09-06,271
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-09-13,274
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-09-20,317
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-09-27,234
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-10-04,225
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-10-11,196
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-10-18,194
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-10-25,171
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-01,188
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-08,151
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-15,112
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-22,127
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-11-29,137
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-12-06,115
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-12-13,89
+municipio,2927408,BA,Salvador,-12.97,-38.51,2026-12-20,65
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-08-09,241
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-08-16,239
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-08-23,205
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-08-30,195
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-09-06,151
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-09-13,183
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-09-20,150
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-09-27,129
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-10-04,121
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-10-11,118
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-10-18,129
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-10-25,106
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-01,106
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-08,80
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-15,99
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-22,117
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-11-29,96
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-12-06,101
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-12-13,86
+municipio,2304400,CE,Fortaleza,-3.73,-38.52,2026-12-20,90
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-08-09,231
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-08-16,282
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-08-23,244
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-08-30,265
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-09-06,229
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-09-13,261
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-09-20,202
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-09-27,250
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-10-04,238
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-10-11,269
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-10-18,279
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-10-25,285
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-01,376
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-08,335
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-15,412
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-22,400
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-11-29,563
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-12-06,592
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-12-13,605
+municipio,5300108,DF,Brasília,-15.79,-47.88,2026-12-20,573
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-08-09,62
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-08-16,71
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-08-23,57
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-08-30,58
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-09-06,57
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-09-13,82
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-09-20,65
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-09-27,82
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-10-04,72
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-10-11,66
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-10-18,93
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-10-25,69
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-01,62
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-08,65
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-15,74
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-22,96
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-11-29,119
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-12-06,92
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-12-13,91
+municipio,3205309,ES,Vitória,-20.32,-40.34,2026-12-20,88
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-08-09,567
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-08-16,521
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-08-23,418
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-08-30,443
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-09-06,465
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-09-13,481
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-09-20,493
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-09-27,477
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-10-04,552
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-10-11,573
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-10-18,619
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-10-25,636
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-01,912
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-08,1077
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-15,1291
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-22,1759
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-11-29,2419
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-12-06,2631
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-12-13,2694
+municipio,5208707,GO,Goiânia,-16.69,-49.26,2026-12-20,2822
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-08-09,224
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-08-16,169
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-08-23,156
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-08-30,132
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-09-06,119
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-09-13,112
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-09-20,94
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-09-27,90
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-10-04,95
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-10-11,71
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-10-18,76
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-10-25,81
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-01,68
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-08,71
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-15,55
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-22,66
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-11-29,80
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-12-06,90
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-12-13,75
+municipio,2111300,MA,São Luís,-2.53,-44.3,2026-12-20,78
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-08-09,37
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-08-16,63
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-08-23,55
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-08-30,37
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-09-06,47
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-09-13,28
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-09-20,26
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-09-27,27
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-10-04,37
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-10-11,31
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-10-18,24
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-10-25,12
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-01,18
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-08,6
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-15,12
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-22,14
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-11-29,13
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-12-06,12
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-12-13,18
+municipio,5103403,MT,Cuiabá,-15.6,-56.1,2026-12-20,9
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-08-09,29
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-08-16,26
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-08-23,16
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-08-30,24
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-09-06,13
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-09-13,19
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-09-20,34
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-09-27,39
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-10-04,35
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-10-11,43
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-10-18,32
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-10-25,26
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-01,27
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-08,21
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-15,23
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-22,26
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-11-29,29
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-12-06,20
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-12-13,21
+municipio,5002704,MS,Campo Grande,-20.47,-54.62,2026-12-20,22
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-08-09,326
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-08-16,336
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-08-23,320
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-08-30,233
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-09-06,258
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-09-13,288
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-09-20,280
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-09-27,315
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-10-04,254
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-10-11,348
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-10-18,333
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-10-25,324
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-01,434
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-08,419
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-15,470
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-22,627
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-11-29,624
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-12-06,629
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-12-13,651
+municipio,3106200,MG,Belo Horizonte,-19.92,-43.94,2026-12-20,610
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-08-09,59
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-08-16,73
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-08-23,45
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-08-30,44
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-09-06,37
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-09-13,40
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-09-20,37
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-09-27,42
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-10-04,35
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-10-11,44
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-10-18,40
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-10-25,40
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-01,41
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-08,45
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-15,46
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-22,42
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-11-29,24
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-12-06,25
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-12-13,32
+municipio,1501402,PA,Belém,-1.46,-48.5,2026-12-20,31
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-08-09,140
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-08-16,157
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-08-23,143
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-08-30,159
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-09-06,142
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-09-13,151
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-09-20,119
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-09-27,146
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-10-04,154
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-10-11,151
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-10-18,164
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-10-25,137
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-01,152
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-08,145
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-15,134
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-22,141
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-11-29,132
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-12-06,138
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-12-13,101
+municipio,2507507,PB,João Pessoa,-7.12,-34.86,2026-12-20,106
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-08-09,12
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-08-16,16
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-08-23,12
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-08-30,19
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-09-06,18
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-09-13,13
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-09-20,14
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-09-27,27
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-10-04,28
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-10-11,32
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-10-18,23
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-10-25,25
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-01,21
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-08,29
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-15,44
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-22,32
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-11-29,26
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-12-06,38
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-12-13,37
+municipio,4106902,PR,Curitiba,-25.43,-49.27,2026-12-20,39
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-08-09,305
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-08-16,285
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-08-23,258
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-08-30,266
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-09-06,267
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-09-13,258
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-09-20,253
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-09-27,209
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-10-04,191
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-10-11,181
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-10-18,211
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-10-25,179
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-01,207
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-08,176
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-15,169
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-22,195
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-11-29,160
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-12-06,166
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-12-13,160
+municipio,2611606,PE,Recife,-8.05,-34.88,2026-12-20,138
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-08-09,144
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-08-16,118
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-08-23,60
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-08-30,83
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-09-06,62
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-09-13,49
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-09-20,70
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-09-27,54
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-10-04,51
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-10-11,35
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-10-18,60
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-10-25,41
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-01,36
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-08,37
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-15,35
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-22,44
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-11-29,33
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-12-06,27
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-12-13,21
+municipio,2211001,PI,Teresina,-5.09,-42.8,2026-12-20,17
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-09,250
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-16,243
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-23,233
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-30,226
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-06,174
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-13,248
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-20,295
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-27,324
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-04,281
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-11,320
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-18,288
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-25,267
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-01,436
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-08,478
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-15,413
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,497
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-29,458
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-06,533
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-13,537
+municipio,3304557,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-20,372
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-08-09,91
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-08-16,83
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-08-23,78
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-08-30,63
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-09-06,47
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-09-13,57
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-09-20,50
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-09-27,46
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-10-04,57
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-10-11,64
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-10-18,50
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-10-25,52
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-01,53
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-08,39
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-15,32
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-22,37
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-11-29,46
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-12-06,56
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-12-13,49
+municipio,2408102,RN,Natal,-5.79,-35.21,2026-12-20,44
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-08-09,1
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-08-16,1
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-08-23,4
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-08-30,18
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-09-06,14
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-09-13,10
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-09-20,19
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-09-27,26
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-10-04,28
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-10-11,21
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-10-18,41
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-10-25,29
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-01,34
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-08,34
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-15,48
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-22,55
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-11-29,61
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-12-06,60
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-12-13,25
+municipio,4314902,RS,Porto Alegre,-30.03,-51.23,2026-12-20,30
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-08-09,60
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-08-16,46
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-08-23,49
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-08-30,29
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-09-06,30
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-09-13,21
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-09-20,28
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-09-27,27
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-10-04,13
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-10-11,18
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-10-18,26
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-10-25,23
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-01,25
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-08,21
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-15,21
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-22,19
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-11-29,16
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-12-06,18
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-12-13,17
+municipio,1100205,RO,Porto Velho,-8.76,-63.9,2026-12-20,17
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-08-09,37
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-08-16,42
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-08-23,31
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-08-30,37
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-09-06,19
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-09-13,30
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-09-20,31
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-09-27,25
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-10-04,23
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-10-11,20
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-10-18,15
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-10-25,11
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-01,25
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-08,31
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-15,30
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-22,32
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-11-29,23
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-12-06,30
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-12-13,19
+municipio,1400100,RR,Boa Vista,2.82,-60.67,2026-12-20,18
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-08-09,38
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-08-16,39
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-08-23,41
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-08-30,26
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-09-06,36
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-09-13,43
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-09-20,38
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-09-27,32
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-10-04,46
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-10-11,73
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-10-18,73
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-10-25,52
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-01,66
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-08,70
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-15,86
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-22,79
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-11-29,87
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-12-06,97
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-12-13,87
+municipio,4205407,SC,Florianópolis,-27.59,-48.55,2026-12-20,79
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-08-09,1092
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-08-16,1274
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-08-23,1088
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-08-30,1047
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-09-06,985
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-09-13,1042
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-09-20,1203
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-09-27,1315
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-10-04,1272
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-10-11,1409
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-10-18,1477
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-10-25,1320
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-01,1873
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-08,1684
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-15,2091
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-22,2152
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-11-29,2269
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-12-06,2174
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-12-13,1774
+municipio,3550308,SP,São Paulo,-23.55,-46.63,2026-12-20,1547
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-08-09,63
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-08-16,74
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-08-23,64
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-08-30,68
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-09-06,61
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-09-13,68
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-09-20,61
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-09-27,67
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-10-04,67
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-10-11,48
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-10-18,55
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-10-25,44
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-01,58
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-08,65
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-15,60
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-22,76
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-11-29,72
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-12-06,60
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-12-13,64
+municipio,2800308,SE,Aracaju,-10.95,-37.07,2026-12-20,47
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-08-09,182
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-08-16,194
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-08-23,182
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-08-30,175
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-09-06,156
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-09-13,190
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-09-20,194
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-09-27,155
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-10-04,145
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-10-11,151
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-10-18,152
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-10-25,158
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-01,167
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-08,157
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-15,142
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-22,151
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-11-29,185
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-12-06,161
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-12-13,84
+municipio,1721000,TO,Palmas,-10.18,-48.33,2026-12-20,27
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-08-09,152
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-08-16,194
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-08-23,154
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-08-30,137
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-09-06,140
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-09-13,143
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-09-20,196
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-09-27,209
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-10-04,192
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-10-11,181
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-10-18,245
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-10-25,245
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-01,290
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-08,253
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-15,252
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-22,285
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-11-29,285
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-12-06,261
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-12-13,259
+municipio,3509502,SP,Campinas,-22.91,-47.06,2026-12-20,212
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-08-09,24
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-08-16,28
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-08-23,19
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-08-30,17
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-09-06,35
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-09-13,34
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-09-20,27
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-09-27,35
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-10-04,31
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-10-11,36
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-10-18,46
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-10-25,41
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-01,38
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-08,49
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-15,53
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-22,69
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-11-29,76
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-12-06,90
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-12-13,91
+municipio,3518800,SP,Guarulhos,-23.46,-46.53,2026-12-20,66
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-08-09,155
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-08-16,179
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-08-23,188
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-08-30,183
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-09-06,142
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-09-13,166
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-09-20,184
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-09-27,189
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-10-04,159
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-10-11,201
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-10-18,234
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-10-25,207
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-01,271
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-08,290
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-15,323
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-22,403
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-11-29,405
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-12-06,314
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-12-13,345
+municipio,4113700,PR,Londrina,-23.31,-51.16,2026-12-20,298
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-08-09,66
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-08-16,62
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-08-23,77
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-08-30,75
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-09-06,68
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-09-13,82
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-09-20,85
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-09-27,81
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-10-04,82
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-10-11,85
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-10-18,63
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-10-25,77
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-01,98
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-08,126
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-15,112
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-22,115
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-11-29,129
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-12-06,107
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-12-13,95
+municipio,4108304,PR,Foz do Iguaçu,-25.54,-54.59,2026-12-20,80
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-08-09,105
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-08-16,104
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-08-23,122
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-08-30,76
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-09-06,123
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-09-13,87
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-09-20,92
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-09-27,100
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-10-04,73
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-10-11,72
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-10-18,88
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-10-25,77
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-01,70
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-08,57
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-15,75
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-22,74
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-11-29,76
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-12-06,70
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-12-13,81
+municipio,2910800,BA,Feira de Santana,-12.27,-38.97,2026-12-20,61
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-08-09,127
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-08-16,121
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-08-23,115
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-08-30,117
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-09-06,155
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-09-13,107
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-09-20,112
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-09-27,117
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-10-04,120
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-10-11,170
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-10-18,165
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-10-25,123
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-01,242
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-08,201
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-15,195
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-22,273
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-11-29,260
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-12-06,245
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-12-13,190
+municipio,3170206,MG,Uberlândia,-18.92,-48.28,2026-12-20,128
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-08-09,118
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-08-16,128
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-08-23,137
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-08-30,127
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-09-06,99
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-09-13,85
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-09-20,91
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-09-27,127
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-10-04,122
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-10-11,102
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-10-18,98
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-10-25,108
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-01,130
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-08,116
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-15,154
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-22,147
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-11-29,184
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-12-06,206
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-12-13,185
+estado,UF-AC,AC,Acre,-9.97,-67.81,2026-12-20,160
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-08-09,99
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-08-16,88
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-08-23,95
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-08-30,105
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-09-06,80
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-09-13,93
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-09-20,79
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-09-27,79
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-10-04,68
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-10-11,70
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-10-18,65
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-10-25,52
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-01,77
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-08,68
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-15,46
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-22,38
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-11-29,44
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-12-06,48
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-12-13,47
+estado,UF-AL,AL,Alagoas,-9.67,-35.74,2026-12-20,45
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-08-09,42
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-08-16,77
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-08-23,70
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-08-30,43
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-09-06,54
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-09-13,56
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-09-20,56
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-09-27,36
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-10-04,22
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-10-11,22
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-10-18,28
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-10-25,14
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-01,26
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-08,26
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-15,20
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-22,17
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-11-29,20
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-12-06,20
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-12-13,16
+estado,UF-AP,AP,Amapá,0.03,-51.07,2026-12-20,16
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-08-09,97
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-08-16,126
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-08-23,97
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-08-30,87
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-09-06,78
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-09-13,84
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-09-20,81
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-09-27,64
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-10-04,67
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-10-11,69
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-10-18,73
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-10-25,52
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-01,70
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-08,66
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-15,81
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-22,63
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-11-29,57
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-12-06,69
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-12-13,89
+estado,UF-AM,AM,Amazonas,-3.12,-60.02,2026-12-20,58
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-08-09,496
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-08-16,431
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-08-23,400
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-08-30,324
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-09-06,394
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-09-13,361
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-09-20,409
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-09-27,334
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-10-04,298
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-10-11,268
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-10-18,282
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-10-25,248
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-01,258
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-08,208
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-15,187
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-22,201
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-11-29,213
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-12-06,185
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-12-13,170
+estado,UF-BA,BA,Bahia,-12.620000000000001,-38.739999999999995,2026-12-20,126
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-08-09,241
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-08-16,239
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-08-23,205
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-08-30,195
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-09-06,151
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-09-13,183
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-09-20,150
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-09-27,129
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-10-04,121
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-10-11,118
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-10-18,129
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-10-25,106
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-01,106
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-08,80
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-15,99
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-22,117
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-11-29,96
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-12-06,101
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-12-13,86
+estado,UF-CE,CE,Ceará,-3.73,-38.52,2026-12-20,90
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-08-09,231
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-08-16,282
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-08-23,244
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-08-30,265
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-09-06,229
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-09-13,261
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-09-20,202
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-09-27,250
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-10-04,238
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-10-11,269
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-10-18,279
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-10-25,285
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-01,376
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-08,335
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-15,412
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-22,400
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-11-29,563
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-12-06,592
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-12-13,605
+estado,UF-DF,DF,Distrito Federal,-15.79,-47.88,2026-12-20,573
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-08-09,62
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-08-16,71
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-08-23,57
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-08-30,58
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-09-06,57
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-09-13,82
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-09-20,65
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-09-27,82
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-10-04,72
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-10-11,66
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-10-18,93
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-10-25,69
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-01,62
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-08,65
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-15,74
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-22,96
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-11-29,119
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-12-06,92
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-12-13,91
+estado,UF-ES,ES,Espírito Santo,-20.32,-40.34,2026-12-20,88
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-08-09,567
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-08-16,521
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-08-23,418
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-08-30,443
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-09-06,465
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-09-13,481
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-09-20,493
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-09-27,477
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-10-04,552
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-10-11,573
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-10-18,619
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-10-25,636
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-01,912
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-08,1077
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-15,1291
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-22,1759
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-11-29,2419
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-12-06,2631
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-12-13,2694
+estado,UF-GO,GO,Goiás,-16.69,-49.26,2026-12-20,2822
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-08-09,224
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-08-16,169
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-08-23,156
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-08-30,132
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-09-06,119
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-09-13,112
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-09-20,94
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-09-27,90
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-10-04,95
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-10-11,71
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-10-18,76
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-10-25,81
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-01,68
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-08,71
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-15,55
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-22,66
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-11-29,80
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-12-06,90
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-12-13,75
+estado,UF-MA,MA,Maranhão,-2.53,-44.3,2026-12-20,78
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-08-09,37
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-08-16,63
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-08-23,55
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-08-30,37
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-09-06,47
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-09-13,28
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-09-20,26
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-09-27,27
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-10-04,37
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-10-11,31
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-10-18,24
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-10-25,12
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-01,18
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-08,6
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-15,12
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-22,14
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-11-29,13
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-12-06,12
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-12-13,18
+estado,UF-MT,MT,Mato Grosso,-15.6,-56.1,2026-12-20,9
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-08-09,29
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-08-16,26
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-08-23,16
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-08-30,24
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-09-06,13
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-09-13,19
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-09-20,34
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-09-27,39
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-10-04,35
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-10-11,43
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-10-18,32
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-10-25,26
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-01,27
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-08,21
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-15,23
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-22,26
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-11-29,29
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-12-06,20
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-12-13,21
+estado,UF-MS,MS,Mato Grosso do Sul,-20.47,-54.62,2026-12-20,22
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-08-09,453
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-08-16,457
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-08-23,435
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-08-30,350
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-09-06,413
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-09-13,395
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-09-20,392
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-09-27,432
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-10-04,374
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-10-11,518
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-10-18,498
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-10-25,447
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-01,676
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-08,620
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-15,665
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-22,900
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-11-29,884
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-12-06,874
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-12-13,841
+estado,UF-MG,MG,Minas Gerais,-19.42,-46.11,2026-12-20,738
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-08-09,59
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-08-16,73
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-08-23,45
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-08-30,44
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-09-06,37
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-09-13,40
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-09-20,37
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-09-27,42
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-10-04,35
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-10-11,44
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-10-18,40
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-10-25,40
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-01,41
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-08,45
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-15,46
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-22,42
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-11-29,24
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-12-06,25
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-12-13,32
+estado,UF-PA,PA,Pará,-1.46,-48.5,2026-12-20,31
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-08-09,140
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-08-16,157
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-08-23,143
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-08-30,159
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-09-06,142
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-09-13,151
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-09-20,119
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-09-27,146
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-10-04,154
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-10-11,151
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-10-18,164
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-10-25,137
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-01,152
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-08,145
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-15,134
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-22,141
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-11-29,132
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-12-06,138
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-12-13,101
+estado,UF-PB,PB,Paraíba,-7.12,-34.86,2026-12-20,106
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-08-09,233
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-08-16,257
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-08-23,277
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-08-30,277
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-09-06,228
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-09-13,261
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-09-20,283
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-09-27,297
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-10-04,269
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-10-11,318
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-10-18,320
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-10-25,309
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-01,390
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-08,445
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-15,479
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-22,550
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-11-29,560
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-12-06,459
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-12-13,477
+estado,UF-PR,PR,Paraná,-24.76,-51.67333333333334,2026-12-20,417
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-08-09,305
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-08-16,285
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-08-23,258
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-08-30,266
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-09-06,267
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-09-13,258
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-09-20,253
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-09-27,209
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-10-04,191
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-10-11,181
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-10-18,211
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-10-25,179
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-01,207
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-08,176
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-15,169
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-22,195
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-11-29,160
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-12-06,166
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-12-13,160
+estado,UF-PE,PE,Pernambuco,-8.05,-34.88,2026-12-20,138
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-08-09,144
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-08-16,118
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-08-23,60
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-08-30,83
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-09-06,62
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-09-13,49
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-09-20,70
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-09-27,54
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-10-04,51
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-10-11,35
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-10-18,60
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-10-25,41
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-01,36
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-08,37
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-15,35
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-22,44
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-11-29,33
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-12-06,27
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-12-13,21
+estado,UF-PI,PI,Piauí,-5.09,-42.8,2026-12-20,17
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-09,250
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-16,243
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-23,233
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-08-30,226
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-06,174
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-13,248
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-20,295
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-09-27,324
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-04,281
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-11,320
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-18,288
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-10-25,267
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-01,436
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-08,478
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-15,413
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-22,497
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-11-29,458
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-06,533
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-13,537
+estado,UF-RJ,RJ,Rio de Janeiro,-22.91,-43.17,2026-12-20,372
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-08-09,91
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-08-16,83
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-08-23,78
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-08-30,63
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-09-06,47
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-09-13,57
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-09-20,50
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-09-27,46
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-10-04,57
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-10-11,64
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-10-18,50
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-10-25,52
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-01,53
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-08,39
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-15,32
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-22,37
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-11-29,46
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-12-06,56
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-12-13,49
+estado,UF-RN,RN,Rio Grande do Norte,-5.79,-35.21,2026-12-20,44
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-08-09,1
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-08-16,1
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-08-23,4
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-08-30,18
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-09-06,14
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-09-13,10
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-09-20,19
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-09-27,26
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-10-04,28
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-10-11,21
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-10-18,41
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-10-25,29
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-01,34
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-08,34
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-15,48
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-22,55
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-11-29,61
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-12-06,60
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-12-13,25
+estado,UF-RS,RS,Rio Grande do Sul,-30.03,-51.23,2026-12-20,30
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-08-09,60
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-08-16,46
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-08-23,49
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-08-30,29
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-09-06,30
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-09-13,21
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-09-20,28
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-09-27,27
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-10-04,13
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-10-11,18
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-10-18,26
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-10-25,23
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-01,25
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-08,21
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-15,21
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-22,19
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-11-29,16
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-12-06,18
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-12-13,17
+estado,UF-RO,RO,Rondônia,-8.76,-63.9,2026-12-20,17
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-08-09,37
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-08-16,42
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-08-23,31
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-08-30,37
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-09-06,19
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-09-13,30
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-09-20,31
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-09-27,25
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-10-04,23
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-10-11,20
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-10-18,15
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-10-25,11
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-01,25
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-08,31
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-15,30
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-22,32
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-11-29,23
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-12-06,30
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-12-13,19
+estado,UF-RR,RR,Roraima,2.82,-60.67,2026-12-20,18
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-08-09,38
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-08-16,39
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-08-23,41
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-08-30,26
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-09-06,36
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-09-13,43
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-09-20,38
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-09-27,32
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-10-04,46
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-10-11,73
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-10-18,73
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-10-25,52
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-01,66
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-08,70
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-15,86
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-22,79
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-11-29,87
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-12-06,97
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-12-13,87
+estado,UF-SC,SC,Santa Catarina,-27.59,-48.55,2026-12-20,79
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-08-09,1268
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-08-16,1496
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-08-23,1261
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-08-30,1201
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-09-06,1160
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-09-13,1219
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-09-20,1426
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-09-27,1559
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-10-04,1495
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-10-11,1626
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-10-18,1768
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-10-25,1606
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-01,2201
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-08,1986
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-15,2396
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-22,2506
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-11-29,2630
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-12-06,2525
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-12-13,2124
+estado,UF-SP,SP,São Paulo,-23.30666666666667,-46.74,2026-12-20,1825
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-08-09,63
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-08-16,74
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-08-23,64
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-08-30,68
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-09-06,61
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-09-13,68
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-09-20,61
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-09-27,67
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-10-04,67
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-10-11,48
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-10-18,55
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-10-25,44
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-01,58
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-08,65
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-15,60
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-22,76
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-11-29,72
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-12-06,60
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-12-13,64
+estado,UF-SE,SE,Sergipe,-10.95,-37.07,2026-12-20,47
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-08-09,182
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-08-16,194
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-08-23,182
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-08-30,175
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-09-06,156
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-09-13,190
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-09-20,194
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-09-27,155
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-10-04,145
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-10-11,151
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-10-18,152
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-10-25,158
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-01,167
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-08,157
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-15,142
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-22,151
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-11-29,185
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-12-06,161
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-12-13,84
+estado,UF-TO,TO,Tocantins,-10.18,-48.33,2026-12-20,27

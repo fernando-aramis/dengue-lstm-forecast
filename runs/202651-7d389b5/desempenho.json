@@ -1,0 +1,97 @@
+{
+  "gerado_em": "2026-12-31T17:18:36+00:00",
+  "criterio": {
+    "atraso_semanas": 4,
+    "n_min": 100
+  },
+  "por_h": {
+    "1": {
+      "n": 132,
+      "acertos": 95,
+      "cobertura": 0.7196969696969697,
+      "wilson_inf": 0.6376988688732459,
+      "wilson_sup": 0.7892694551091839,
+      "largura_media": 96.1969696969697,
+      "mae_lstm": 54.85606060606061,
+      "mae_ingenuo": 36.84848484848485,
+      "skill": -0.4886924342105263,
+      "mae_log_lstm": 0.2835323718276243,
+      "mae_log_ingenuo": 0.17972424489029815,
+      "skill_log": -0.577596678737972,
+      "mae_mediano_cidade_lstm": 17.0,
+      "mae_mediano_cidade_ingenuo": 10.75,
+      "skill_mediano_cidade": -0.5813953488372092,
+      "n_cidades": 33
+    },
+    "2": {
+      "n": 99,
+      "acertos": 70,
+      "cobertura": 0.7070707070707071,
+      "wilson_inf": 0.6110382270180278,
+      "wilson_sup": 0.7876336750548921,
+      "largura_media": 125.39393939393939,
+      "mae_lstm": 61.90909090909091,
+      "mae_ingenuo": 48.878787878787875,
+      "skill": -0.26658400495970236,
+      "mae_log_lstm": 0.29373521375034056,
+      "mae_log_ingenuo": 0.23560878306049624,
+      "skill_log": -0.2467074017139652,
+      "mae_mediano_cidade_lstm": 17.0,
+      "mae_mediano_cidade_ingenuo": 14.333333333333334,
+      "skill_mediano_cidade": -0.18604651162790686,
+      "n_cidades": 33
+    },
+    "3": {
+      "n": 66,
+      "acertos": 47,
+      "cobertura": 0.7121212121212122,
+      "wilson_inf": 0.5936275059135345,
+      "wilson_sup": 0.8072805002019328,
+      "largura_media": 143.07575757575756,
+      "mae_lstm": 80.93939393939394,
+      "mae_ingenuo": 66.5909090909091,
+      "skill": -0.21547212741751975,
+      "mae_log_lstm": 0.328424840232468,
+      "mae_log_ingenuo": 0.2712043607826543,
+      "skill_log": -0.21098657589680392,
+      "mae_mediano_cidade_lstm": 18.0,
+      "mae_mediano_cidade_ingenuo": 18.0,
+      "skill_mediano_cidade": 0.0,
+      "n_cidades": 33
+    },
+    "4": {
+      "n": 33,
+      "acertos": 23,
+      "cobertura": 0.696969696969697,
+      "wilson_inf": 0.5266186485419944,
+      "wilson_sup": 0.8262446857594641,
+      "largura_media": 158.87878787878788,
+      "mae_lstm": 98.9090909090909,
+      "mae_ingenuo": 102.66666666666667,
+      "skill": 0.0365997638724912,
+      "mae_log_lstm": 0.3606784643409452,
+      "mae_log_ingenuo": 0.34354543105417534,
+      "skill_log": -0.04987123023058948,
+      "mae_mediano_cidade_lstm": 21.0,
+      "mae_mediano_cidade_ingenuo": 21.0,
+      "skill_mediano_cidade": 0.0,
+      "n_cidades": 33
+    }
+  },
+  "snapshots_usados": [
+    "previsoes_202643.csv",
+    "previsoes_202644.csv",
+    "previsoes_202645.csv",
+    "previsoes_202646.csv",
+    "previsoes_202647.csv",
+    "previsoes_202648.csv",
+    "previsoes_202649.csv",
+    "previsoes_202650.csv",
+    "previsoes_202651.csv"
+  ],
+  "periodo": {
+    "inicio": "2026-11-01",
+    "fim": "2026-11-22"
+  },
+  "ultima_semana_observada": "2026-12-20"
+}
